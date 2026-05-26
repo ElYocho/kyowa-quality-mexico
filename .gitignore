@@ -1,0 +1,5 @@
+env.php
+*.log
+/vendor/
+node_modules/
+.DS_Store
